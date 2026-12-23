@@ -1,0 +1,6 @@
+{
+  "name": "Smart Yatra",
+  "description": "Find government buses, check routes and departure times, track real-time GPS locations on an interactive map, receive delay alerts, and check destination weather in one simple place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
